@@ -46,7 +46,7 @@
   });
 
   // Hide broken images so the "Add photo" placeholder shows
-  document.querySelectorAll('img').forEach(function (img) {
+  document.querySelectorAll('.gallery img, .portrait img').forEach(function (img) {
     function hide() { img.style.visibility = 'hidden'; }
     img.addEventListener('error', hide);
     if (img.complete && !img.naturalWidth) hide();
